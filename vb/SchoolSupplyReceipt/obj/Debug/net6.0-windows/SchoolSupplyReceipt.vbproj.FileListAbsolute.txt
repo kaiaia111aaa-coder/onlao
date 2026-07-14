@@ -1,0 +1,14 @@
+C:\Users\WKS33\Downloads\vb\SchoolSupplyReceipt\obj\Debug\net6.0-windows\SchoolSupplyReceipt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WKS33\Downloads\vb\SchoolSupplyReceipt\obj\Debug\net6.0-windows\SchoolSupplyReceipt.AssemblyInfoInputs.cache
+C:\Users\WKS33\Downloads\vb\SchoolSupplyReceipt\obj\Debug\net6.0-windows\SchoolSupplyReceipt.AssemblyInfo.vb
+C:\Users\WKS33\Downloads\vb\SchoolSupplyReceipt\obj\Debug\net6.0-windows\SchoolSupplyReceipt.vbproj.CoreCompileInputs.cache
+C:\Users\WKS33\Downloads\vb\SchoolSupplyReceipt\bin\Debug\net6.0-windows\SchoolSupplyReceipt.exe
+C:\Users\WKS33\Downloads\vb\SchoolSupplyReceipt\bin\Debug\net6.0-windows\SchoolSupplyReceipt.deps.json
+C:\Users\WKS33\Downloads\vb\SchoolSupplyReceipt\bin\Debug\net6.0-windows\SchoolSupplyReceipt.runtimeconfig.json
+C:\Users\WKS33\Downloads\vb\SchoolSupplyReceipt\bin\Debug\net6.0-windows\SchoolSupplyReceipt.dll
+C:\Users\WKS33\Downloads\vb\SchoolSupplyReceipt\bin\Debug\net6.0-windows\SchoolSupplyReceipt.pdb
+C:\Users\WKS33\Downloads\vb\SchoolSupplyReceipt\obj\Debug\net6.0-windows\SchoolSupplyReceipt.dll
+C:\Users\WKS33\Downloads\vb\SchoolSupplyReceipt\obj\Debug\net6.0-windows\refint\SchoolSupplyReceipt.dll
+C:\Users\WKS33\Downloads\vb\SchoolSupplyReceipt\obj\Debug\net6.0-windows\SchoolSupplyReceipt.pdb
+C:\Users\WKS33\Downloads\vb\SchoolSupplyReceipt\obj\Debug\net6.0-windows\SchoolSupplyReceipt.genruntimeconfig.cache
+C:\Users\WKS33\Downloads\vb\SchoolSupplyReceipt\obj\Debug\net6.0-windows\ref\SchoolSupplyReceipt.dll
